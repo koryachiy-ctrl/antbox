@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AntBox</string>
+    <string name="admin_description">Изолированная среда Android (Рабочий профиль) для безопасного запуска приложений без доступа к личным данным.</string>
+</resources>
